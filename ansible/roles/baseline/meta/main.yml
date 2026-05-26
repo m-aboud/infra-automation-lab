@@ -1,0 +1,21 @@
+---
+galaxy_info:
+  role_name: baseline
+  author: Mohammed Abood
+  description: Baseline Linux configuration — packages, SSH hardening, sysctl, UFW, fail2ban.
+  license: MIT
+  min_ansible_version: "2.16"
+  platforms:
+    - name: Ubuntu
+      versions: [jammy, noble]
+    - name: Debian
+      versions: [bookworm]
+    - name: EL
+      versions: ["8", "9"]
+  galaxy_tags:
+    - hardening
+    - security
+    - baseline
+collections:
+  - community.general
+  - ansible.posix

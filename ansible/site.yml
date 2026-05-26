@@ -1,0 +1,10 @@
+---
+# Top-level playbook: apply baseline hardening to all hosts.
+- name: Apply baseline configuration
+  hosts: all
+  become: true
+  gather_facts: true
+
+  roles:
+    - role: baseline
+      tags: [baseline]
